@@ -1,0 +1,322 @@
+body::before {
+    content: "";
+
+    position: fixed;
+
+    inset: 0;
+
+    background: rgba(255, 255, 255, 0.25);
+
+    z-index: -1;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    background-image: url("background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.button {
+    display: flex;
+    justify-content: center;
+}
+
+.heading {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+    color: black;
+    text-shadow: 4px 4px rgba(0, 0, 0, .2);
+    font-family: "Comic Sans MS", cursive;
+    text-shadow:
+        3px 3px white,
+        6px 6px rgba(0, 0, 0, .2);
+}
+
+.heading {
+    margin-top: 40px;
+}
+
+.button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin-top: 40px;
+}
+
+.bag {
+    width: 500px;
+    height: 500px;
+
+    border: none;
+    border-radius: 50%;
+
+    left: 50%;
+    right: 50%;
+
+    background: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 0;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.bag img {
+    width: 400px;
+    height: 400px;
+    object-fit: contain;
+}
+
+.bag:hover {
+    transform: scale(1.05);
+}
+
+.bag:active {
+    transform: scale(0.9);
+}
+
+.shop {
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    width: 150px;
+    height: 60px;
+
+    border-radius: 15px;
+    border: none;
+
+    font-size: 24px;
+    font-weight: bold;
+
+    color: white;
+
+    background: linear-gradient(#ffb347, #ff8c42);
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .2);
+}
+
+.shop_body {
+    display: grid;
+
+    grid-template-columns: repeat(2, 300px);
+
+    justify-content: center;
+
+    gap: 40px;
+
+    margin-top: 40px;
+    grid-template-rows: 1fr 1fr
+}
+
+.cart_img,
+.motor_img,
+.worker_img,
+.manager_img {
+
+    width: 150px;
+
+    height: 150px;
+
+    object-fit: contain;
+
+}
+
+.shop_body p {
+
+    font-family: "Comic Sans MS", cursive;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+}
+
+.cart_img:active {
+    transform: scale(0.9);
+}
+
+
+.motor_img:active {
+    transform: scale(0.9);
+}
+
+
+.worker_img:active {
+    transform: scale(0.9);
+}
+
+
+.manager_img:active {
+    transform: scale(0.9);
+}
+
+.reset {
+    background-color: black;
+    color: white;
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    transition: transform 0.2s ease;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.reset:hover {
+    background-color: white;
+    color: black;
+}
+
+.reset:active {
+    transform: scale(1.1);
+}
+
+.score {
+    position: fixed;
+
+    top: 20px;
+    right: 20px;
+
+    background: #fff;
+
+    padding: 15px 25px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .2);
+
+    font-size: 28px;
+
+    background: white;
+    padding: 6px 10px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .15);
+
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.pop {
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    font-size: 30px;
+    animation: popcorn 1.5s forwards;
+}
+
+@keyframes popcorn {
+    0% {
+        transform: translate(-50%, 0) scale(0.2);
+    }
+
+    30% {
+        transform: translate(-50%, -240px) scale(1.2);
+    }
+
+    100% {
+        transform: translate(-50%, 100vh) scale(1);
+    }
+}
+
+button {
+    cursor: pointer;
+}
+
+.popup {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    border: 3px solid black;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    z-index: 1000;
+}
+
+.popup button {
+    margin-top: 10px;
+}
+
+svg {
+    margin-left: 12px;
+}
+
+.cart,
+.motor_cart,
+.worker,
+.manager,
+.win {
+
+    background: white;
+
+    border-radius: 25px;
+
+    padding: 20px;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .2);
+
+    border: 4px solid #ffd54f;
+
+    transition: transform .2s ease;
+
+    cursor: pointer;
+}
+
+.cart:hover,
+.motor_cart:hover,
+.worker:hover,
+.manager:hover,
+.win:hover {
+    transform: translateY(-10px);
+}
+
+.back {
+
+    position: fixed;
+
+    bottom: 20px;
+
+    left: 20px;
+
+
+    width: 120px;
+
+    height: 50px;
+
+
+    border: none;
+
+    border-radius: 15px;
+
+
+    background: #ff6b6b;
+
+    color: white;
+
+
+    font-size: 20px;
+
+    font-weight: bold;
+
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .2);
+
+}
+
+.win {
+    display: flex;
+    grid-column: span 2;
+    justify-content: center;
+    align-items: center;
+    font-family: "Comic Sans MS", cursive;
+}

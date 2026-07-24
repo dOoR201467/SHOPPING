@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHOP</title>
+    <link rel="stylesheet" href="index.css">
+    <script src="index.js"></script>
+    <link rel="icon" href="images.png">
+</head>
+
+<body>
+    <div class="heading">
+        <h1>SHOP</h1>
+        <svg width="60px" margin-left="10px" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <title>shopping</title>
+            <path
+                d="M12,13A5,5 0 0,1 7,8H9A3,3 0 0,0 12,11A3,3 0 0,0 15,8H17A5,5 0 0,1 12,13M12,3A3,3 0 0,1 15,6H9A3,3 0 0,1 12,3M19,6H17A5,5 0 0,0 12,1A5,5 0 0,0 7,6H5C3.89,6 3,6.89 3,8V20A2,2 0 0,0 5,22H19A2,2 0 0,0 21,20V8C21,6.89 20.1,6 19,6Z" />
+        </svg>
+    </div>
+    <div class="shop_body">
+        <div class="cart" onclick="cartClick()">
+            <img class="cart_img" src="cart.png">
+            <p>Shopping Cart: 200 shopping points</p>
+            <p>2 points per click</p>
+        </div>
+
+        <div class="motor_cart" onclick="motorClick()">
+            <img class="motor_img" src="motor.png">
+            <p>Motorized Cart: 500 shopping points</p>
+            <p>5 points per click</p>
+        </div>
+
+        <div class="worker" onclick="workerClick()">
+            <img class="worker_img" src="worker.png">
+            <p>Worker: 1k shopping points</p>
+            <p>10 points per click</p>
+        </div>
+
+        <div class="manager" onclick="managerClick()">
+            <img src="manager.png" class="manager_img">
+            <p>Manager: 5k shopping points</p>
+            <p>20 points per click</p>
+        </div>
+        <div class="win" onclick="winClick()">
+            <h4>BEAT THE GAME</h4>
+        </div>
+    </div>
+    <a href="index.html"><button class="back">BACK</button></a>
+    <div id="popup" class="popup">
+        <p id="popupText"></p>
+        <button onclick="closePopup()">OK</button>
+    </div>
+</body>
+
+</html>
